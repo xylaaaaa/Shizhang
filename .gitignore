@@ -1,0 +1,6 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcuserstate
+shizhang-ledger.json
+ui-test-ledger.json
